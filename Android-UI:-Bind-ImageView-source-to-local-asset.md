@@ -1,4 +1,4 @@
-There are many ways you can set the ImageView source image nativelly in Android, but with MvvmCross you ussually wants to bind the image source to a property of your ViewModel. To bind the image source first put your local image in the Asset folder in your Android project. Then, expose its path thought a ViewModel property, and bind the _AssetImagePath_ property in the axml file.
+There are many ways you can set the ImageView source image nativelly in Android, but with MvvmCross you ussually wants to bind the image source to a property of your ViewModel. To bind the image source first put your local image in the Assets folder in your Android project and make sure it is marked as Android Asset in the image properties window. Then, expose its path throught a ViewModel property, and bind the _AssetImagePath_ property in the axml file.
 
 _MyViewModel.cs_
 ```
